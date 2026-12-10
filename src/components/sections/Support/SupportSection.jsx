@@ -1,9 +1,10 @@
 import GetStartedBtn from "../../GetStartedBtn/GetStartedBtn";
+import team from "../../../assets/team-4-min.png";
 
 export default function Support() {
   return (
     <div className="lg:px-[60px] xl:px-[350px] py-[50px] flex flex-col lg:flex-row justify-center items-center gap-5">
-      <img src="/src/assets/team-4-min.png" alt="team-4" className="w-[75%] lg:w-[40%] xl:w-1/2 ml-12" />
+      <img src={team} alt="team-4" className="w-[75%] lg:w-[40%] xl:w-1/2 ml-12" />
       <div className="flex flex-col gap-4 w-full p-6 md:px-14 lg:w-[50%] ml-12">
         <h2 className="text-[clamp(36px,5vw,52px)] font-[500] ">24/7/365 Support</h2>
         <p className="text-[clamp(16px,3vw,18px)]">

@@ -1,31 +1,37 @@
 import PlanCard from "../../PlanCard/PlanCard";
+import maximum from "../../../assets/maximum.png";
+import fully from "../../../assets/fully.png";
+import ddos from "../../../assets/ddos.png";
+import bandwidth from "../../../assets/bandwidth.png";
+
 export default function PlanSection() {
   const PlansDetails = [
     {
       id: 1,
-      imgSrc: "/src/assets/maximum.png",
+      imgSrc: maximum,
       title: "Maximum Performance",
       description: "Sample text. Click to select the Text Element.",
     },
     {
       id: 2,
-      imgSrc: "/src/assets/fully.png",
+      imgSrc: fully,
       title: "Fully Secure Data Centers",
       description: "Sample text. Click to select the Text Element.",
     },
     {
       id: 3,
-      imgSrc: "/src/assets/ddos.png",
+      imgSrc: ddos,
       title: "DDoS Attack Prevention",
       description: "Sample text. Click to select the Text Element.",
     },
     {
       id: 4,
-      imgSrc: "/src/assets/bandwidth.png",
+      imgSrc: bandwidth,
       title: "Get Unmetered Bandwidth",
       description: "Sample text. Click to select the Text Element.",
     },
   ];
+
   return (
     <section className="w-full py-[80px] px-[40px] md:px-[50px] lg:px-[80px] xl:px-[300px]">
       <h2 className="text-[clamp(24px,5vw,40px)] font-bold text-center mb-22">

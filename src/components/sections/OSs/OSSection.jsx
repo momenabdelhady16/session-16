@@ -14,7 +14,7 @@ export default function Os() {
         Free OS Setup for Dedicated Servers
       </h2>
       <p className="text-[clamp(16px,3vw,18px)]">
-        Need a Custom OS? ​Duis aute irure dolor in reprehenderit in voluptate
+        Need a Custom OS? Duis aute irure dolor in reprehenderit in voluptate
         velit esse cillum dolore eu fugiat
       </p>
       <div className="flex flex-col md:flex-row justify-center lg:justify-between flex-wrap mt-10 gap-12 lg:gap-8">
